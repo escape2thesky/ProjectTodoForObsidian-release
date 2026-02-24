@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-kanban-todo",
+  "name": "Project ToDo",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Manage tasks as Markdown files with Kanban board and Gantt chart views.",
+  "author": "Shusaku Umeda",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
